@@ -1,9 +1,9 @@
 {
   "task_ak83xn71j": {
-    "lastRun": 1796597719279,
+    "lastRun": 1796615775767,
     "lastAlertText": "🚨 *GLOBAL POLICY TRIGGERS ALERT*\n• *Source/Speaker:* Reserve Bank of India \\(RBI\\)\n• *Announcement:* The RBI has asked state\\-run oil companies to source half of their dollar requirements from the open market, reversing an earlier measure that allowed them to obtain dollars directly from the central bank\\. This action led to the Indian rupee slipping past the 92\\-per\\-dollar level\\.\n• *Market Stance:* 🔴 BEARISH\n\n📊 *CONFIDENCE LEVEL:* HIGH \\(90\\% \\- Explicit central bank action reported by Reuters and other news outlets\\)\n\n🎯 *INDIAN MARKET IMPACT:*\n• *Vulnerable Sectors:* OGCs, Aviation, Chemicals, EMS\n• *Strategic Tailwinds:* None\n• *Expected FII Sentiment:* Net Outflows \\(Weakening rupee and increased import costs typically deter foreign investment, potentially leading to increased dollar demand and further rupee depreciation\\)\n\n💡 *TACTICAL ACTIONABLE OUTCOME:* Overweight sectors with strong domestic demand and low import dependence; underweight OGCs, Aviation, and other import\\-heavy sectors due to higher dollar procurement costs and currency pressure\\.",
     "lastEmbedding": null,
-    "consecutiveFailures": 11,
+    "consecutiveFailures": 12,
     "lastError": "Google Gemini API Quota Exceeded (429: Out of Tokens). Please set GROQ_API_KEY (gsk_...) or OPENAI_API_KEY in GitHub Secrets / .env, or switch your Provider in Settings."
   },
   "task_lfe72iyrm": {
